@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Chevrolet",
-  "generated_at": "2026-11-18T20:17:00",
-  "vehicle_count": 572,
+  "generated_at": "2026-12-10T03:49:21",
+  "vehicle_count": 567,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1326,17 +1326,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Silverado 1500 Work Truck  | Durabed | Cruise Cntrl | Skid Plate",
-      "vin": "3GCNKAEK0SG363574",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/67e0b9cceb81.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 54572.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Ford F-350 Super Duty XL FX4 Pkg 6.7L Powerstroke Diesel | Rear Camera | Remote Keyless Entry | Front Split Bench Seat",
       "vin": "1FT8W3BT0SEC33876",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/cb1069ca56e5.html",
@@ -1656,17 +1645,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Colorado 4WD Trail Boss | Dual-Zn Climate | Cruise Cntrl",
-      "vin": "1GCPTEEK9T1267567",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/785e9a08eae4.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 51963.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Colorado 4WD ZR2 | Cruise Cntrl | Bose Prem Audio | 360 HD Vision",
       "vin": "1GCPTFEK9T1267994",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/5ebb1f14ed07.html",
@@ -1818,28 +1796,6 @@
       "model": "Colorado",
       "condition": "new",
       "price": 53398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Colorado 4WD Trail Boss | Adv Trailer Pkg | 20in Wheels | Rmt Start",
-      "vin": "1GCPTEEK5T1315081",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ecae20ea0255.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 53593.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Colorado 4WD Work Truck | Adv Trailer Pkg | Rmt Start | Saf",
-      "vin": "1GCPTBEK9T1317866",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/23a15fda5532.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 48659.0,
       "price_currency": "CAD"
     },
     {
@@ -1997,17 +1953,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Colorado 4WD Trail Boss | Off-Rd W/2in Lift | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "1GCPTEEK4T1332907",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/2791d4d5fb58.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 57583.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Colorado 4WD Z71 | Conve Pkg | Htd Str Wheel & Seats | Vntd Seats | Stowflex Tailgate",
       "vin": "1GCPTDEK9T1334002",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/550ce25fe824.html",
@@ -2060,17 +2005,6 @@
       "model": "Colorado",
       "condition": "new",
       "price": 53493.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Colorado 4WD Trail Boss",
-      "vin": "1GCPTEEK9T1342736",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a327d863b93a.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 53793.0,
       "price_currency": "CAD"
     },
     {
@@ -2129,17 +2063,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Colorado 4WD Work Truck | Convenience Pkg | Keyles Entry | Stowflex Tailgate",
-      "vin": "1GCPTBEKXT1342887",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/35c5fa8e3313.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 49384.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Colorado 4WD ZR2 | Off-Rd | Htd Str Wheel | Vntd Seats | Sunroof | Rmt Start",
       "vin": "1GCPTFEK7T1336360",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/fdab52b1a964.html",
@@ -2170,17 +2093,6 @@
       "model": "Corvette",
       "condition": "new",
       "price": 122825.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Equinox EV LT | Midnight Pkg | 17.7in Display | Rmt Start | H",
-      "vin": "3GN7DLRR3TS193156",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b2930d639e90.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 47194.0,
       "price_currency": "CAD"
     },
     {
@@ -2228,17 +2140,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 ZR2  | Cruise Control | Bose Prem Audio | 360 Cam",
-      "vin": "3GCUKHELXTG153532",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4b1f1fb5ed5c.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 82763.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 RST | Cruise Control | Remote Start | 360 Vision",
       "vin": "3GCUKEELXTG232908",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/834499ce0ef1.html",
@@ -2280,28 +2181,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 63514.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | 2in Lift | 360 HD Cam | Pwr Seat",
-      "vin": "3GCUKFED8TG368324",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/bb1a35ed3808.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 76748.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | 2in Lift | EZ Lift Pwr | HD Rr Cam",
-      "vin": "3GCUKCED4TG452204",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d6364dcdef59.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 63853.0,
       "price_currency": "CAD"
     },
     {
@@ -2357,17 +2236,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 58695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom | 20in Wheels | Hight Capacity Susp",
-      "vin": "3GCPKBEK7TG458617",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b9e3b0aedc73.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 58823.0,
       "price_currency": "CAD"
     },
     {
@@ -2448,17 +2316,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | 2in Lift | 20in Wheels | Pwr Seat",
-      "vin": "3GCUKFED3TG457881",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/086998f0389f.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 66925.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | 2in Lift | HD Rr Cam",
       "vin": "3GCUKCE86TG464115",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a409b459dbe5.html",
@@ -2478,28 +2335,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 63748.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss |2in Lift | Pwr Seat",
-      "vin": "3GCPKCEK1TG462250",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/317946b19d11.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 56295.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | 2in Lift | Skid Plt",
-      "vin": "3GCPKCEK5TG462252",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4cc7e167c4e1.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 59563.0,
       "price_currency": "CAD"
     },
     {
@@ -2569,17 +2404,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | Trailer Pkg | 13.4 Screen | HD Rear Vision Cam",
-      "vin": "2GCUKEED3T1224926",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4834ef9ede8f.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 67068.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | Htd Str Wheel | Htd Seats | Rmt Start",
       "vin": "2GCUKEED1T1225038",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/f5abe8420df3.html",
@@ -2624,17 +2448,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd | 2 Lift | Protect Pkg | Htd Str Wheel& Seats",
-      "vin": "3GCUKFED6TG483567",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/19525ec209ab.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 70538.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 RST | True North Ed. | Z71 Off-Rd | Trailer Pkg | Htd Seats",
       "vin": "2GCUKEED8T1227563",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/6c7650082d37.html",
@@ -2676,17 +2489,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 65308.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd | 2 Lift | Protect Pkg | Htd Str Wheel & Seats",
-      "vin": "3GCUKFED9TG483577",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ef04b0fc75bc.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 70538.0,
       "price_currency": "CAD"
     },
     {
@@ -2764,17 +2566,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 65308.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd Susp | 2in Lift | Duramax 3.0L | Rmt Start",
-      "vin": "3GCUKCE82TG437915",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d1c976d389b3.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 61307.0,
       "price_currency": "CAD"
     },
     {
@@ -2954,17 +2745,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd Suspension | 2in Lift | Rmt Start",
-      "vin": "3GCUKCED8TG509438",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4c94cf7d0ccf.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 62508.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 RST |True North | Convenience Pkg | Htd Str Wheel & Seats",
       "vin": "1GCPKEEK4TZ499885",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/51fee3c6ae72.html",
@@ -2984,17 +2764,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 61453.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd Suspension | 2in Lift | Duramax 3.0L | Rmt Start",
-      "vin": "3GCUKFE88TG479006",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/7faa11986580.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 71413.0,
       "price_currency": "CAD"
     },
     {
@@ -3020,17 +2789,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd Suspension | 2in Lift | Rmt Start",
-      "vin": "3GCUKCEDXTG479097",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/9408be9a8995.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 61968.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK9TZ500724",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/096cd6a17954.html",
@@ -3042,254 +2800,168 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK4TZ500713",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/630c7b90b637.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK6TZ501099",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ce66465ead28.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK0TZ500708",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a194fdd947e3.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 Custom | High Capacity Suspen pkg | Rmt Start | Tr",
+      "name": "2026 Chevrolet Silverado 1500 Custom | High Capacity Suspen pkg | Rmt Start | Trailering Pkg",
       "vin": "1GCPKBEK8TZ500079",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8b48065b5fb6.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 57859.0,
+      "price": 67859.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEKXTZ501199",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/72eacb82ba72.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK3TZ500590",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/708a4355efee.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK9TZ501212",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c6bb849dba49.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
-      "vin": "1GCPKEEK8TZ501377",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8d9e63665452.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 63453.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom | Trailer Pkg | Rmt Start | 20in Wheels | S",
-      "vin": "1GCPKBEK4TZ501116",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/0bbfda0f6b73.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 57859.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Rmt Start | Htd Str Wheel & Seats | 20in Wheels",
       "vin": "1GCPKEEK3TZ500802",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ad37c77ad7e4.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63453.0,
+      "price": 62153.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt",
-      "vin": "2GCUKEED3T1236882",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/2fcf9a968390.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 71688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt Start | Conve Pkg",
       "vin": "3GCUKEED7TG518031",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/3bea07f85fd0.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 70803.0,
+      "price": 69503.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Conve Pkg | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Conve Pkg | Htd Str Wheel & Seats | Rmt Start",
       "vin": "3GCUKEED9TG518046",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/efe6688c12a1.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 70803.0,
+      "price": 69503.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Conve Pkg | Htd Str Wheel &",
-      "vin": "3GCUKEED9TG518080",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/52cf647bfecf.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 72183.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Conve Pkg | Htd Str Wheel &",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Conve Pkg | Htd Str Wheel & Seats | Rmt Start",
       "vin": "3GCUKEEDXTG519058",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4409c2c79622.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 70803.0,
+      "price": 69503.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt Start | Conve Pkg",
       "vin": "3GCUKEED6TG518053",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a79867fd8894.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 70803.0,
+      "price": 69503.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt",
+      "name": "2026 Chevrolet Silverado 1500 RST | True North Ed | Htd Str Wheel & Seats | Rmt Start | Conve Pkg",
       "vin": "3GCUKEED1TG518042",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/941f7e27b831.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 70803.0,
+      "price": 69503.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd Suspen W/2in Lift | Duramax",
+      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd Suspen W/2in Lift | Duramax 3.0L | Rmt Start",
       "vin": "3GCUKFE84TG475311",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/26520fec0ff1.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 73098.0,
+      "price": 71798.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd Suspen W/2in Lift | Duramax",
-      "vin": "3GCUKFE84TG502197",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/434a296472e4.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 82128.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd Suspe W/2in Lift | Dura",
-      "vin": "3GCUKCE85TG475817",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/71091498e95e.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 65943.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 RST | True North | Conve Pkg | Front Split Bench S",
-      "vin": "3GCPKEEK4TG443350",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b79cfd0667bf.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 62948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd Suspen W/2in Lift | Rmt",
+      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd Suspen W/2in Lift | Rmt Start | Trailering Pkg",
       "vin": "3GCUKCED7TG492308",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a687c53689f6.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd Suspen W/2in Lift | Htd Str",
-      "vin": "3GCUKFE82TG478675",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/6de6ed1613eb.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
       "condition": "new",
-      "price": 73413.0,
+      "price": 61594.0,
       "price_currency": "CAD"
     },
     {
@@ -3403,17 +3075,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss | Off-Rd W/2in Lift | Rmt Start | Convenience Pkg",
-      "vin": "3GCUKCED5TG509106",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/35b3462149d5.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 62223.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Sunroof | Htd Str Wheel & Seats",
       "vin": "1GCUKEEL2TZ559089",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/89fdf7a6c055.html",
@@ -3470,17 +3131,6 @@
     },
     {
       "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "1GCUKEEL7TZ561680",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/aa7d0a50318e.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 75273.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Htd Str Wheel & Seats | Rmt Start",
       "vin": "1GCUKEEL5TZ561662",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/83b0e0f61fce.html",
       "year": 2026,
@@ -3499,17 +3149,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 75768.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss",
-      "vin": "3GCUKFE82TG463304",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/09e209aeb072.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 78223.0,
       "price_currency": "CAD"
     },
     {
@@ -3546,6 +3185,127 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chevrolet Silverado 1500 LT",
+      "vin": "1GCUKDE81TZ582286",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/50f0bb128fab.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 63524.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd W/2in Lift | Sunroof | Htd Str Wheel & Seats",
+      "vin": "3GCUKFED9TG520904",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ba2cd56f8eb7.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 73769.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 ZR2 Suspension Pkg | Sunroof | Htd Seats | Multi-Flex Tailgate",
+      "vin": "3GCUKHEL0TG285215",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d1ab602165f5.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 89219.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 ZR2 Suspension Pkg | Sunroof | Htd Seats | Multi-Flex Tailgate",
+      "vin": "3GCUKHEL9TG284905",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/249bed5dcdff.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 88724.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss | Off-Rd W/2in Lift | Htd Str Wheel & Seats | Sunroof",
+      "vin": "3GCUKFE89TG474963",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/37fb7e81c930.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 79128.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Sunroof | Htd Str Wheel & Seats",
+      "vin": "1GCUKEE80TZ593558",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/35104f3c68c8.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 76278.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST | True North | Rmt Start | Htd Str Wheel & Seats | Bose Spkr",
+      "vin": "3GCUKEED1TG518641",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/7ac355ac3345.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 71829.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Sunroof | Htd Str Wheel & Seats",
+      "vin": "1GCUKEE81TZ593150",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/f9e5b42504a2.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 76278.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Sunroof | Htd Str Wheel & Seats",
+      "vin": "1GCUKEE86TZ593175",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d9fe8947fbe5.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 76278.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Sunroof | Htd Str Wheel & Seats",
+      "vin": "1GCUKEE85TZ593992",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/6a9d4609e6dc.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 76278.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST | Z71 Off-Rd | True North | Sunroof | Htd Str Wheel & Seats",
+      "vin": "1GCUKEE82TZ593951",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/5b948176b78f.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 76278.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Silverado 2500 Custom | Z71 Off-Rd Pkg | Rmt Start | HD Rear Visi",
       "vin": "2GC4KME75T1241313",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b2cdcdd1a3ad.html",
@@ -3568,17 +3328,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 2500 LT | Htd STr Wheel & Seats | 22in Wheels | Rmt Start",
-      "vin": "2GC1KNE7XT1239727",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/804a75c949e2.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 2500",
-      "condition": "new",
-      "price": 80179.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 3500 High Country | 20in Wheels | Off-Rd Susp",
       "vin": "1GC4KVEY5TF230187",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/28f4ddb07f42.html",
@@ -3598,17 +3347,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": 99808.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LT | Dual Zn Climate | Pwr Seats | 360 HD Cam",
-      "vin": "1GC3KTEY4TF127925",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/7113d9a8ac4a.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 76888.0,
       "price_currency": "CAD"
     },
     {
@@ -3656,17 +3394,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 3500 Work Truck | Rmt Start | Cruise Control | HD Rr Vi",
-      "vin": "1GC4KSE70TF383355",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b90ca2ce2373.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 74014.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 3500 High Country | Z71 Off-Rd Pkg | Gooseneck/5th Whee",
       "vin": "1GC4KVEYXTF408353",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e0525c8e49f2.html",
@@ -3686,28 +3413,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": 111618.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LTZ | Z71 Off-Rd Pkg | Trail Boss Pkg | Duramax 6.",
-      "vin": "1GC4KUEY2TF414593",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/65d355c0b748.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 111918.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LTZ Off-Rd | Trail Boss Pkg | Gooseneck/5th Wheel",
-      "vin": "1GC4KUEYXTF414468",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/19344eab139d.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 111918.0,
       "price_currency": "CAD"
     },
     {
@@ -3763,17 +3468,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": 94676.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 4WD Crew Cab 172  High Country",
-      "vin": "1GC4KVEY8TF410294",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e3af4bb59bdb.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 118493.0,
       "price_currency": "CAD"
     },
     {
@@ -3884,17 +3578,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": 111618.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LT | Z71 Off-Rd | Trail Boss Pkg | Gooseneck/5th Wheel Pkg",
-      "vin": "1GC4KTEY3TF424043",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/9a6e1d0fa68f.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 100788.0,
       "price_currency": "CAD"
     },
     {
@@ -4096,17 +3779,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 3500 LTZ",
-      "vin": "1GC4KUEY3TF428812",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b46fdf742d4d.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 111423.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 3500 LT",
       "vin": "2GC4KTEY8T1247027",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8e1fe43c4f9a.html",
@@ -4206,17 +3878,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Suburban LT | Rmt Start | 8 Seats | Dual-Zn Climate | Heate",
-      "vin": "1GNS6CKD3TR383853",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c945cf007f14.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "condition": "new",
-      "price": 92665.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Tahoe High Country | Sunroof | 8 Seats | Heated Seats |",
       "vin": "1GNS6TKL3TR113660",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e69a90e2e8b0.html",
@@ -4294,28 +3955,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Tahoe LT | Htd Str Wheel & Seats | Rmt Start | 22in Wheels | Htd Outside Mirrors",
-      "vin": "1GNS6NKD9TR347516",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/566d6acf33fb.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Tahoe",
-      "condition": "new",
-      "price": 85707.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Tahoe Z71",
-      "vin": "1GNS6PKL6TR433899",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/f9199671e6e5.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Tahoe",
-      "condition": "new",
-      "price": 105889.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Trailblazer LT | Cruise Cntrl | Heated Seats | Rmt Start",
       "vin": "KL79MRSL6TB152085",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8cd7f74a1c63.html",
@@ -4324,6 +3963,50 @@
       "model": "Trailblazer",
       "condition": "new",
       "price": 36695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer RS | Htd Str Wheel & Seats | Rmt Start | Sunroof | Roof Rails",
+      "vin": "KL79MUSL2TB339407",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b004e3296ea9.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 42168.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer LT AWD | Htd Str Wheel & Seats | Midnight Ed. | Rmt Start | Lane Keep",
+      "vin": "KL79MRSL2TB354115",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/0d96a54eecec.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 34538.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer ACTIV | Htd Str Wheel & Seats | Rmt Start | Roof Rails | Sunroof",
+      "vin": "KL79MSSL0TB333108",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/dda63a38f9ac.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 41463.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer LT AWD | Htd Str Wheel & Seats | Midnight Ed. | Rmt Start | Lane Keep",
+      "vin": "KL79MRSL2TB352915",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/9ba487df13a8.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 35033.0,
       "price_currency": "CAD"
     },
     {
@@ -4423,17 +4106,6 @@
       "model": "Trax",
       "condition": "new",
       "price": 31459.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Trax ACTIV | Pwr Seat | Cruise Cntrl | Remote Start",
-      "vin": "KL77LKE24TC199002",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4b28f8fa9dd1.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 32614.0,
       "price_currency": "CAD"
     },
     {
@@ -4558,17 +4230,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trax 1RS| Remote Start | Cruise Cntrl | 18in Wheels",
-      "vin": "KL77LGE25TC210716",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a1647df6c5d7.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 28874.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Trax 2RS | Rmt Start | Heated Seats | Cruise Cntrl | Sunroof",
       "vin": "KL77LJE25TC208283",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/7ebcd8abc084.html",
@@ -4602,17 +4263,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trax LT | Pwr Seats | Rmt Start | Park Assist | HD Rr C",
-      "vin": "KL77LHE27TC223411",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/226dac2b759f.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 29690.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Trax 2RS | 18in Wheels | Heat Seat | Pwr Seat | HD Rr Cam",
       "vin": "KL77LJE24TC219579",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/37e37afd1c57.html",
@@ -4643,17 +4293,6 @@
       "model": "Trax",
       "condition": "new",
       "price": 33608.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Trax 2RS | Pwr Seats | Rmt Start | Park Assist | HD Rr Cam",
-      "vin": "KL77LJE2XTC213057",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a2ed818274cb.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 33172.0,
       "price_currency": "CAD"
     },
     {
@@ -4822,17 +4461,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trax ACTIV | Sunroof | Htd Str Wheel & Seats | Rmt Start | Roof Rails",
-      "vin": "KL77LKE23TC276961",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c468191e551a.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 33733.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 GMC Terrain AWD Elevation | Rmt Start | AC | Heat Seats | Cruise Cntrl",
       "vin": "3GKALUEG0TL305096",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/bf3f46d80574.html",
@@ -4911,39 +4539,6 @@
     },
     {
       "name": "2027 Chevrolet Bolt LT | Remote Start | Cruise Control | HD Rear Camera",
-      "vin": "1G1FY6EV5VF110209",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/18fd52404ca3.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 36609.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS | Rmt Start | Heated Fr Seats | Cruise Cntrl | HD Rr Camera",
-      "vin": "1G1FZ6EV3VF113025",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4ce222d838d6.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 39209.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS | Remote Start | Cruise Control | HD Rear Camera",
-      "vin": "1G1FZ6EV6VF113553",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/1cac8ddd38be.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 39209.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT | Remote Start | Cruise Control | HD Rear Camera",
       "vin": "1G1FY6EV7VF114035",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/da99cebfebe5.html",
       "year": 2027,
@@ -4987,17 +4582,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt RS | Htd & Vntd Seats | Htd Str Wheel | Rmt Start  | HD Rear Vision Cam",
-      "vin": "1G1FZ6EV5VF115066",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/f2fa5f1b3881.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 39394.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Bolt RS | Rmt Start | Heated Fr Seats | Cruise Control",
       "vin": "1G1FZ6EV3VF115146",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/59c077d286c4.html",
@@ -5017,17 +4601,6 @@
       "model": "Bolt",
       "condition": "new",
       "price": 42579.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT | Rmt Start | Cruise Cntrl | Pwr Seat | Heat Seat",
-      "vin": "1G1FY6EV9VF116126",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/24e7804e9402.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 37204.0,
       "price_currency": "CAD"
     },
     {
@@ -5119,17 +4692,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT | Htd Str Wheel | Htd & Vnt Seats | Rmt start | HD Rr Vision Cam",
-      "vin": "1G1FY6EV6VF120294",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d44dac83a42a.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 37213.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Bolt RS | Htd Str Wheel | Vnt & Htd Seats | Rmt Start | Rr Cam Mirror",
       "vin": "1G1FZ6EV6VF121071",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/9f7ea765dbf8.html",
@@ -5141,28 +4703,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT | Htd Str Wheel | Htd & Vntd Seats | Rear Park Assist | Rmt Start",
-      "vin": "1G1FY6EV1VF113124",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/2c366cc1208c.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 37854.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS",
-      "vin": "1G1FZ6EV6VF126626",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/423a621f66f7.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 41654.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Colorado 4WD ZR2 | Off-Rd | Rear Park Assist |Htd & Vntd Seats | Htd Str Wheel",
       "vin": "1GCPTFEE7V1107481",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c89ed8d7a9bb.html",
@@ -5171,17 +4711,6 @@
       "model": "Colorado",
       "condition": "new",
       "price": 72323.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Colorado 4WD Work Truck | Adv Trailer Pkg | Stowflex Tailgate | Cruise Control",
-      "vin": "1GCPTBEE4V1106927",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8e103b74e887.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 51773.0,
       "price_currency": "CAD"
     },
     {
@@ -5292,6 +4821,83 @@
       "model": "Colorado",
       "condition": "new",
       "price": 69668.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Trail Boss | Off-Rd W/2in Lift | Stowflex Tailgate | Rmt Keyless Entry",
+      "vin": "1GCPTEEEXV1120784",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c6f9197bc114.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 56148.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Work Truck | Rmt Keyless Entry | Rmt Locking Tailgate | Safety Pkg",
+      "vin": "1GCPTBEE9V1125361",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b19630418b58.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 48294.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Work Truck | Keyless Entry | Safety Pkg | Hitch View |  Pwr Seat",
+      "vin": "1GCPTBEE5V1128743",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/fbabf28e9b89.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 48294.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Work Truck | Keyless Entry | Safety Pkg | Hitch View |  Pwr Seat",
+      "vin": "1GCPTBEE7V1128789",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/523919574030.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 48294.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Z71 | Htd Str Seats | Rmt Start | Stowflex Tailgate | Pwr Seats",
+      "vin": "1GCPTDEE6V1128195",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b4d5da115159.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 59754.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Work Truck | Keyless Entry | Safety Pkg | Hitch View |  Pwr Seat",
+      "vin": "1GCPTBEE3V1128840",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e28d628c7469.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 48294.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD ZR2 | Off-Rd | Htd Str Wheel & Seats | Sunroof | Rmt Start",
+      "vin": "1GCPTFEE8V1128324",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/fd9920c66650.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 70954.0,
       "price_currency": "CAD"
     },
     {
@@ -5412,80 +5018,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GN7DMRR5VS106740",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/2f4c0b5c0b70.html",
+      "name": "2027 Chevrolet Corvette 1LT | Performance Exhaust | Mag Ride | Removable Roof Panel",
+      "vin": "1G1YS2D55V5304197",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/85eab6b46b54.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Equinox EV",
+      "model": "Corvette",
       "condition": "new",
-      "price": 47089.0,
+      "price": 122599.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GN7DMRR9VS106739",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/380f79c03874.html",
+      "name": "2027 Chevrolet Corvette 1LT | Z51 Performance Pkg | Pwr Retractable Hard Top | Rear Cam Mirror",
+      "vin": "1G1YA3D58V5104553",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c315575caf70.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Equinox EV",
+      "model": "Corvette",
       "condition": "new",
-      "price": 47089.0,
+      "price": 113754.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GN7DMRP1VS109665",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/94f6e583a997.html",
+      "name": "2027 Chevrolet Corvette 1LT | Performance Exhaust | Removable Roof Panel Rear Cam Mirror",
+      "vin": "1G1YS2D50V5304222",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e3448326f84b.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Equinox EV",
+      "model": "Corvette",
       "condition": "new",
-      "price": 43409.0,
+      "price": 125249.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GN7DMRP8VS110439",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/cd0660175e7c.html",
+      "name": "2027 Chevrolet Corvette 2LT | Vntd Seats | Htd Str Wheel | Performance Exhaust | Mag Ride",
+      "vin": "1G1YT2D58V5304241",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d04c3516663c.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Equinox EV",
+      "model": "Corvette",
       "condition": "new",
-      "price": 43409.0,
+      "price": 139468.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GN7DMRP8VS110442",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/53a04bd2115c.html",
+      "name": "2027 Chevrolet Corvette 1LT | Performance Exhaust | Mag Ride | Pwr Folding Hard Top",
+      "vin": "1G1YS3D53V5304253",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/503ad25adfdd.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Equinox EV",
+      "model": "Corvette",
       "condition": "new",
-      "price": 43409.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel &",
-      "vin": "3GN7DMRR6VS110019",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/401292109f36.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 48458.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Fast Chrgng Adapter | Htd Str Wheel &",
-      "vin": "3GN7DMRR6VS110022",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/bd0ddfb972ae.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 48458.0,
+      "price": 137519.0,
       "price_currency": "CAD"
     },
     {
@@ -5555,17 +5139,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Rmt Start | Roof Rails | Fast Chrgn Adapter",
-      "vin": "3GN7DSRR6VS118576",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e2c4021a1694.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 51389.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Rmt Start | Roof Rails | Lvl 2 & Fast Chrgn",
       "vin": "3GN7DSRR3VS118325",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/368802b78ba3.html",
@@ -5596,17 +5169,6 @@
       "model": "Equinox EV",
       "condition": "new",
       "price": 51984.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox EV RS | Rmt Start | Htd Str Wheel & Seats | Roof Rails | Lane Keep Assist",
-      "vin": "3GN7DSRR5VS115202",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/20736ceaff6a.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 52798.0,
       "price_currency": "CAD"
     },
     {
@@ -5643,6 +5205,259 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Htd Str Wheel & Seats | Rmt Start | Tire Inflation Kit",
+      "vin": "3GN7DMRR5VS121321",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c8e4143d0ea4.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 48599.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Rmt Start | Htd Str Wheel & Seats | Roof Rails | Lvl 2 Fast Chrgn",
+      "vin": "3GN7DSRR3VS120690",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/dd76a9fb043c.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52558.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Rmt Start | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DSRR4VS118544",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/951f5f544f6f.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 51984.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Htd Str Wheel & Seats | Rmt Start | Lane Keep Assist",
+      "vin": "3GN7DMRR4VS113453",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/0fe1c2a3a83b.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 46909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Htd Str Wheel & Seats | Rmt Start | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DMRR0VS113451",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ec641b74cd5b.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 46909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Roof Rails | Htd Str Wheel & Seats | Rmt Start | Lane Keep Assist",
+      "vin": "3GN7DSRR7VS122023",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/a28a9bffc752.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 53438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Lvl 2 & Fast Chrgn Adapter | Htd Str Wheel & Seats",
+      "vin": "3GN7DMRR2VS114326",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/adf87365160d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 46909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Rmt Start | Htd Str Wheel & Seats | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DMRR3VS111368",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c3db8e602764.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 47208.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Rmt Start | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DSRR3VS122908",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/58fc9ce86514.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Rmt Start | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DSRR6VS122935",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/5c473d8e1ee7.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52738.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Rmt Start | Roof Rails | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DSRR0VS122851",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/419dc95c61e6.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52738.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Htd Str Wheel & Seats | Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DMRR1VS112566",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/78719c7c116e.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 46909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR9VS122928",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/1f3fd48ac5d0.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR0VS122915",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/40c504a8cfc1.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR6VS122966",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8beb07dc934e.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52738.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR3VS122889",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c1bb17e29bf0.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 53438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR8VS122869",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/55a045b9b2d5.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 53438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR2VS122947",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/3a7df66f8d8a.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 53438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRRXVS122985",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/99739e85d8ca.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Htd Str Wheel & Seats | Roof Rails | Hitch View | Rmt Start",
+      "vin": "3GN7DSRR8VS122967",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/fb65a325359d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52738.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Roof Rails | Lvl 2 & Fast Chrgn Adapter | Htd Str Wheel & Seats",
+      "vin": "3GN7DSRR1VS122986",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/60c3cec6a2c2.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV RS | Roof Rails | Lvl 2 & Fast Chrgn Adapt | Htd Str Wheel | Rmt Start",
+      "vin": "3GN7DSRR4VS123551",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/35fcaaeb141b.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 52798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY | Htd Str Wheel & Seats | Rmt Start |  Lvl 2 & Fast Chrgn Adapter",
+      "vin": "3GN7DMRR8VS121233",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/31a3efe0ad9a.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 47209.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Chevrolet Equinox AWD ACTIV | Htd Str Wheel & Seats | Wireless Phone",
       "vin": "3GNAXSEG8VL199902",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/94a4859ad1f2.html",
@@ -5662,17 +5477,6 @@
       "model": "Equinox",
       "condition": "new",
       "price": 50243.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD RS | Htd & Vntd Seats | Pano Sunroof | Htd Str",
-      "vin": "3GNAXTEG0VL225219",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d2ef581b8380.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 50489.0,
       "price_currency": "CAD"
     },
     {
@@ -5698,61 +5502,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox AWD LT Convenience | HD Rear Cam | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GNAXPEG5VL242394",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/08f21adec95d.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 39299.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT Convenience | HD Rear Cam | Htd Str Wheel & Seats | Rmt Start",
-      "vin": "3GNAXPEG4VL238241",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/d7d58c67f207.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 40639.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT | Htd Str Wheel & Seats | Rmt start | Lane Keep Assist",
-      "vin": "3GNAXPEG1VL235345",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/fb90261dd2f7.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 39494.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT",
-      "vin": "3GNAXPEG1VL242568",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ccc963259f62.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 39299.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT",
-      "vin": "3GNAXPEG3VL242524",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/92aad6b7b69e.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 39299.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Equinox AWD LT | Htd Str Wheel & Seats | Rmt Start | Rear Park Assist",
       "vin": "3GNAXPEG2VL242790",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c009c77cea5c.html",
@@ -5772,17 +5521,6 @@
       "model": "Equinox",
       "condition": "new",
       "price": 39144.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT | Htd Str Wheel & Seats | Rmt Start | Wireless Phone Chrgn",
-      "vin": "3GNAXPEG2VL263705",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e2eec0845ebc.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 42399.0,
       "price_currency": "CAD"
     },
     {
@@ -5816,6 +5554,17 @@
       "model": "Equinox",
       "condition": "new",
       "price": 39679.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox AWD RS | Htd & Vntd Seats | Roof Rails | Rmt Start | Pano Sunroof",
+      "vin": "3GNAXTEG0VL225978",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b8edddf8c2f7.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "new",
+      "price": 49589.0,
       "price_currency": "CAD"
     },
     {
@@ -5874,17 +5623,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Silverado 1500 ZR2 | Off-Rd | Htd Str Wheel & Seats | Rmt Start | Vntd Seats",
-      "vin": "3GCUKHEN4VG111328",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/2302b071538a.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 106168.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Silverado 1500 ZR2 | Off-Rd | Htd Str Wheel & Seats | Rmt start | Vntd Seats",
       "vin": "3GCUKHEN0VG111326",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c37d86979b20.html",
@@ -5907,6 +5645,182 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Chevrolet Silverado 1500 High Country | Htd Str Wheel | Htd & Vntd Seats | Pano Sunroof",
+      "vin": "3GCUKDE80VG115170",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4ee238cb17f1.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 101723.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 High Country | Sunroof | Assist Steps | Htd Str Wheel & Seats",
+      "vin": "3GCUKDEM2VG102093",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/6e6083499ba8.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 101793.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 ZR2 Suspension | Off- Rd | Htd Str Wheel & Seats | Sunroof",
+      "vin": "3GCUKHE84VG117219",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/f681233428dd.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 104373.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE8XVG117536",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ae3926ff50ce.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 95613.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE80VG121563",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8b72347187be.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 88763.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE81VG121507",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/43fcd29f8e26.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 88268.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE85VG121509",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/e19916b8e180.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 89103.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE87VG117543",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b8e29c1463fa.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 87713.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 High Country | Htd Str Wheel | Htd & Vntd Seats | Sunroof | Rmt Start",
+      "vin": "3GCUKDE85VG115276",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/492e3f2a7321.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 103494.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE86VG119624",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/7cc6b2cf843c.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 87713.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKFE89VG119066",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/f98bb52137d0.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 101733.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKGE82VG119187",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/2eb8d7501857.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 77738.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Susp Pkg | Diesel | Htd Seats | Rmt Start",
+      "vin": "3GCUKGE82VG120369",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8aa35c8b95c2.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 77738.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 ZR2 Suspension | Off-Rd Performance Display | Htd & Vntd Seats",
+      "vin": "3GCUKHE8XVG121114",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/781aa6319d8a.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 107103.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 ZR2 Off-Rd | Hitch View | Multi-Flex Tailgate | Vntd Seats | Rmt Start",
+      "vin": "3GCUKHE82VG127389",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/6c7f0ec095b1.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 104373.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss | Off-Rd Lifted Suspen Pkg | Htd Str Wheel & Seats",
+      "vin": "3GCUKFE87VG120376",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/226d797f1401.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 95628.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Chevrolet Silverado EV Max Range Work Truck | Tailgate Multiflex | Rmt Start | Lane Keep Assist",
       "vin": "1GC10WEL9VU400343",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/ccc55f6f62c5.html",
@@ -5915,17 +5829,6 @@
       "model": "Silverado EV",
       "condition": "new",
       "price": 100179.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Suburban RST 1/2 Ton | Prem Smooth Ride Suspen | Bose 10-Sp",
-      "vin": "1GNS6EKD6VR114745",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/22ab407c241c.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "condition": "new",
-      "price": 106808.0,
       "price_currency": "CAD"
     },
     {
@@ -5984,14 +5887,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Tahoe High Country | Enhanced Trailer View | Pano Sunroo",
-      "vin": "1GNS6TK80VR105062",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/4eff66062c35.html",
+      "name": "2027 Chevrolet Suburban LT | Htd Seats | HD Surround Vision | Rmt Start | Auto Climate Ctrl",
+      "vin": "1GNS6CKD9VR187807",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/9b4a1a4fcbe5.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Tahoe",
+      "model": "Suburban",
       "condition": "new",
-      "price": 124758.0,
+      "price": 92449.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Suburban Z71 Off-Rd | Mag Ride | Htd Str Wheel & Seats | Video Format | Sunroof",
+      "vin": "1GNS6DKD6VR190198",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/c0e4de273bb0.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "condition": "new",
+      "price": 108713.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Suburban Z71 Off-Rd Pkg | Pano Sunroof | Htd Str Wheel & Seats | Rmt Start",
+      "vin": "1GNS6DKD0VR197437",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/dddafd1ddd60.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "condition": "new",
+      "price": 109208.0,
       "price_currency": "CAD"
     },
     {
@@ -6003,17 +5928,6 @@
       "model": "Tahoe",
       "condition": "new",
       "price": 130618.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Tahoe High Country |Duramax 3.0L | Adv Trailering Pkg |",
-      "vin": "1GNS6TK86VR107785",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/adb2b3e58707.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Tahoe",
-      "condition": "new",
-      "price": 126233.0,
       "price_currency": "CAD"
     },
     {
@@ -6036,6 +5950,50 @@
       "model": "Tahoe",
       "condition": "new",
       "price": 95988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe LT | Htd Seats | Rmt Start | Pano Sunroof | Hitch View | Adv Trailer Pkg",
+      "vin": "1GNS6NKD2VR184744",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/8a517e128b38.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new",
+      "price": 92074.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe LT | Htd Seats | Video Format | Rmt Start | Pano Sunroof | Adv Trailer Pkg",
+      "vin": "1GNS6NKD8VR192122",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/3d2c580f4c5a.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new",
+      "price": 92074.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe LT | Htd Seats | Video Format | Rmt Start | Pano Sunroof | Adv Trailer Pkg",
+      "vin": "1GNS6NKD5VR192143",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/fc87aa26a139.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new",
+      "price": 92074.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe LT | Htd Seats | Video Format | Rmt Start | Pano Sunroof | Adv Trailer Pkg",
+      "vin": "1GNS6NKD3VR193260",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/471f1898ecf2.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new",
+      "price": 89649.0,
       "price_currency": "CAD"
     },
     {
@@ -6091,28 +6049,6 @@
       "model": "Traverse",
       "condition": "new",
       "price": 63508.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Traverse Z71 | Rmt Start | Htd Str Wheel & Seats | Roof Rai",
-      "vin": "1GNEVJKS1VJ158643",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/16f144e67094.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "new",
-      "price": 64523.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Traverse Z71 | Pano Sunroof | Htd Str Wheel & Seats | Rmt S",
-      "vin": "1GNEVJKSXVJ160987",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/083e7d137a8f.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "new",
-      "price": 65018.0,
       "price_currency": "CAD"
     },
     {
@@ -6215,17 +6151,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Traverse RS",
-      "vin": "1GNEVLKSXVJ112286",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/233d1d18783d.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "new",
-      "price": 72778.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Traverse Z71",
       "vin": "1GNEVJKS6VJ173106",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/b49e32cf9a1b.html",
@@ -6245,17 +6170,6 @@
       "model": "Traverse",
       "condition": "new",
       "price": 71968.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Traverse RS | Htd Str Wheel & Seats | Rmt Start | Pano Sunroof | 7-Passenger",
-      "vin": "1GNEVLKS0VJ200893",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/529f780e71d0.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "new",
-      "price": 72463.0,
       "price_currency": "CAD"
     },
     {
@@ -6289,6 +6203,39 @@
       "model": "Traverse",
       "condition": "new",
       "price": 72238.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Traverse Z71 | Rmt Start | Htd Str Wheel & Seats | Roof Rails | Pano Sunroof",
+      "vin": "1GNEVJKS6VJ208422",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/9a2ea6731758.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new",
+      "price": 69928.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Traverse Z71 | Htd Str Wheel & Seats | Rmt Start | Rear Cam Mirror | 7 Seater",
+      "vin": "1GNEVJKS6VJ214852",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/362d718c7f7f.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new",
+      "price": 63758.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Traverse Z71 | Htd Str Wheel & Seats | Rmt Start | Rear Cam Mirror | 7 Seater",
+      "vin": "1GNEVJKS2VJ214587",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/66a1212223b8.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new",
+      "price": 63758.0,
       "price_currency": "CAD"
     }
   ]
