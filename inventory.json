@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Chevrolet",
-  "generated_at": "2026-12-10T03:49:21",
-  "vehicle_count": 567,
+  "generated_at": "2026-12-10T14:07:04",
+  "vehicle_count": 581,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,7 +13,7 @@
       "make": "Ford",
       "model": "F-250",
       "condition": "used",
-      "price": 21600.0,
+      "price": 20051.0,
       "price_currency": "CAD"
     },
     {
@@ -72,28 +72,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Mercedes-Benz GLK-Class GLK 250 BlueTec | Power Lock Doors | Remote Keyless Entry | Cruise Control",
-      "vin": "WDCGG0EB9EG187347",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/71a161379533.html",
-      "year": 2014,
-      "make": "Mercedes-Benz",
-      "model": "GLK-Class GLK 250 BlueTec",
-      "condition": "used",
-      "price": 17044.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Hyundai Santa Fe Sport Limited | Power Driver Seat | Sun/ Moonroof | Back-Up Camera | Leather Interior",
-      "vin": "5XYZUDLA5FG272313",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/9ae9e09cdf6f.html",
-      "year": 2015,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 13980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Chevrolet Traverse LS 7- Passenger AWD | Cruise Control | Keyless Entry | Power Driver Seat | 3rd Row Seat",
       "vin": "1GNKVFKD2GJ315570",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/890602f13a30.html",
@@ -105,17 +83,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 GMC Sierra 3500HD SLT | Sun/ Moonroof | Back-Up Camera | Remote Engine Start | Leather Interior",
-      "vin": "1GT42XC80GF293069",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/adc260f78d5b.html",
-      "year": 2016,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "used",
-      "price": 62980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Jeep Cherokee North | Power Driver Seat | Cruise Control | Back-Up Camera | Keyless Entry | Remote Engine Start",
       "vin": "1C4PJMCS0GW196660",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/d525350f0014.html",
@@ -123,7 +90,7 @@
       "make": "Jeep",
       "model": "Cherokee",
       "condition": "used",
-      "price": 9980.0,
+      "price": 11080.0,
       "price_currency": "CAD"
     },
     {
@@ -134,18 +101,7 @@
       "make": "Lexus",
       "model": "RX",
       "condition": "used",
-      "price": 29980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 RAM 3500 ST | Cruise Control | Back-Up Camera | Keyless Entry | Running Boards | Auto-Dimming Rearview Mirror",
-      "vin": "3C63R3CL0GG208466",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/485b261cb4a1.html",
-      "year": 2016,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 35980.0,
+      "price": 28048.0,
       "price_currency": "CAD"
     },
     {
@@ -167,7 +123,29 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 23680.0,
+      "price": 21700.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 GMC Terrain SLE AWD | Back-Up Camera | Cruise Control | Keyless Entry | Bluetooth | Power Driver Seat",
+      "vin": "2GKFLSEK7H6304375",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/4dd71ee6e229.html",
+      "year": 2017,
+      "make": "GMC",
+      "model": "Terrain",
+      "condition": "used",
+      "price": 14000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Hyundai Tucson SE | Cruise Control | Back-Up Camera | Sun/ Moonroof | Heated Steering Wheel | Power Driver Seat",
+      "vin": "KM8J3CA22HU429184",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/6309a6653e29.html",
+      "year": 2017,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 14742.0,
       "price_currency": "CAD"
     },
     {
@@ -182,14 +160,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 RAM 1500 Express 5.7L 4WD | Cruise Control | Power Door Locks | Keyless Entry | Power Windows",
-      "vin": "3C6RR7KT0HG718515",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/9a19941519f3.html",
+      "name": "2017 Mercedes-Benz GLA GLA 250 | Sunroof | Leather Interior | Remote Engine Start | Cruise Control | Back-Up Camera",
+      "vin": "WDCTG4GB8HJ325342",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/605928a5fd7f.html",
       "year": 2017,
-      "make": "RAM",
-      "model": "1500",
+      "make": "Mercedes-Benz",
+      "model": "GLA",
       "condition": "used",
-      "price": 25980.0,
+      "price": 18080.0,
       "price_currency": "CAD"
     },
     {
@@ -204,17 +182,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Chevrolet Equinox Premier 1.5L | Back-Up Camera | Remote Engine Start | Sun/ Moonroof | Lane Keep Assist",
-      "vin": "2GNAXVEV0J6147338",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/df94b81faf75.html",
-      "year": 2018,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "used",
-      "price": 18980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Ford F-350 Super Duty XLT | Power Driver Seat | Cruise Control | Running Boards | 6th Seat | Back-Up Camera",
       "vin": "1FT8W3BT1JEC50538",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/1a98626de3df.html",
@@ -222,7 +189,18 @@
       "make": "Ford",
       "model": "F-350",
       "condition": "used",
-      "price": 46980.0,
+      "price": 48080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 GMC Sierra 3500HD SLT 6.6L Diesel | Long Box | Sunroof | Running Boards",
+      "vin": "1GT42XEY8JF174139",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/a2285ec176fa.html",
+      "year": 2018,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "used",
+      "price": 59980.0,
       "price_currency": "CAD"
     },
     {
@@ -255,7 +233,29 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "used",
-      "price": 15980.0,
+      "price": 14848.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Toyota Camry XSE | Power Driver Seat | Leather Interior | Back-Up Camera | Adaptive Cruise Control | Sunroof",
+      "vin": "4T1BZ1HK3JU006665",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/293a677e47c4.html",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "used",
+      "price": 26638.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Chevrolet Corvette Z06 2LZ | Keyless Ignition | Leather Interior | Dual Zone Climate Control | Rear View Camera",
+      "vin": "1G1YR2D63K5600903",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b91ac1a5edf5.html",
+      "year": 2019,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "condition": "used",
+      "price": 111089.0,
       "price_currency": "CAD"
     },
     {
@@ -281,28 +281,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Ford F-150 Lariat | Power Driver Seat | Heated Seats | Remote Engine Start | Moonroof | Heated Steering Wheel",
-      "vin": "1FTEW1EP5KFA70674",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/fad8620f17ad.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 38900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Ford Flex Limited EcoBoost | Adaptive Cruise Control | Heated Driver Seat | Keyless Entry",
-      "vin": "2FMHK6DT2KBA15732",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/f83f50c326d5.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "Flex",
-      "condition": "used",
-      "price": 22980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Land Rover Range Rover Sport HSE 4WD | Power Driver Seat | Panoramic Moonroof | Power Liftgate | Push Button Start",
       "vin": "SALWR2RK2KA854302",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/70d66d13ceca.html",
@@ -321,29 +299,18 @@
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 31980.0,
+      "price": 23997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 3500 Laramie 6.7L 4WD | Power Driver Seat | Sun/Moonroof | Keyless Entry | Back-Up Camera",
-      "vin": "3C63R3EL2KG567694",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/a326313ad1f6.html",
-      "year": 2019,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 60243.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Chevrolet Silverado 3500 LTZ",
-      "vin": "1GC4YUEY6LF253292",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/12341ed47de3.html",
+      "name": "2020 Chevrolet Silverado 1500 Work Truck 5.3L Convenience | Back-Up Camera | Cruise Control | Keyless Entry | Power Door Locks",
+      "vin": "1GCRYAEF3LZ315846",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/1bcea0b6dd1d.html",
       "year": 2020,
       "make": "Chevrolet",
-      "model": "Silverado 3500",
+      "model": "Silverado 1500",
       "condition": "used",
-      "price": 69800.0,
+      "price": 28231.0,
       "price_currency": "CAD"
     },
     {
@@ -354,7 +321,7 @@
       "make": "Chevrolet",
       "model": "Spark",
       "condition": "used",
-      "price": 12980.0,
+      "price": 12418.0,
       "price_currency": "CAD"
     },
     {
@@ -365,29 +332,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 44694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 GMC Sierra 3500HD Denali | Power Driver Seat | Cruise Control | Keyless Entry | Rear Parking Aid | Keyless Start",
-      "vin": "1GT49WEY0LF339013",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/3352c7935f4d.html",
-      "year": 2020,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "used",
-      "price": 70325.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 GMC Sierra 3500HD Denali | Sun/ Moonroof | Back-Up Camera | Power Driver Seat | Remote Engine Start | Keyless Entry",
-      "vin": "1GT49WEY7LF291011",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/71351d9f4e22.html",
-      "year": 2020,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "used",
-      "price": 73980.0,
+      "price": 37681.0,
       "price_currency": "CAD"
     },
     {
@@ -398,7 +343,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 21980.0,
+      "price": 19636.0,
       "price_currency": "CAD"
     },
     {
@@ -409,7 +354,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 15980.0,
+      "price": 17080.0,
       "price_currency": "CAD"
     },
     {
@@ -442,18 +387,29 @@
       "make": "Chevrolet",
       "model": "Bolt EV",
       "condition": "used",
-      "price": 17980.0,
+      "price": 17028.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Chevrolet Equinox LT | Back-Up Camera | Cruise Control | Keyless Start | Remote Engine Start",
-      "vin": "2GNAXUEV0M6130487",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/a09d53f187f0.html",
+      "name": "2021 Chevrolet Colorado 4WD Work Truck 3.6L | Power Door Locks | Back-Up Camera | Remote Engine Start | Keyless Entry",
+      "vin": "1GCGTBEN9M1203328",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/7172dd03725b.html",
       "year": 2021,
       "make": "Chevrolet",
-      "model": "Equinox",
+      "model": "Colorado",
       "condition": "used",
-      "price": 23900.0,
+      "price": 35000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Chevrolet Corvette 2LT 6.2L Z51 Performance | Htd Str Wheel | Heads-Up Display | Power Driver Seat | Rmt Start",
+      "vin": "1G1YB2D4XM5110447",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/e9582602ea89.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "condition": "used",
+      "price": 84080.0,
       "price_currency": "CAD"
     },
     {
@@ -465,28 +421,6 @@
       "model": "Malibu",
       "condition": "used",
       "price": 17600.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Silverado 1500 High Country 3.0L | Back-Up Camera | Keyless Start | Cruise Control | Power Driver Seat",
-      "vin": "1GCUYHET4MZ111969",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/9f140ba1558a.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 53980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Silverado 1500 LT Trail Boss 6.2L | Power Driver Seat | Back-Up Camera | Blind Spot Monitor | Heated Front Seat",
-      "vin": "1GCPYFEL7MZ201523",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/755fb09aa66b.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 34980.0,
       "price_currency": "CAD"
     },
     {
@@ -512,14 +446,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Chevrolet Spark 1LT FWD 1.5L | Keyless Entry | Hill Start Assist | Cruise Control | Pwr Door Locks",
-      "vin": "KL8CD6SA3MC225214",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/260d85bc5458.html",
+      "name": "2021 Chevrolet Silverado 3500 LT Alaskan Snow Plow Special Edition 6.6L Diesel | Heated Steering Wheel | Remote Engine Start",
+      "vin": "1GC4YTEY9MF135345",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/9bb257f2c67d.html",
       "year": 2021,
       "make": "Chevrolet",
-      "model": "Spark",
+      "model": "Silverado 3500 LT Alaskan Snow Plow Special Edition 6.6L Diesel",
       "condition": "used",
-      "price": 13695.0,
+      "price": 58700.0,
       "price_currency": "CAD"
     },
     {
@@ -531,17 +465,6 @@
       "model": "Suburban",
       "condition": "used",
       "price": 52980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Suburban RST Luxury 5.3L | Aerial View Display System | Heated Steering Wheel | Sun/ Moonroof",
-      "vin": "1GNSKEKD9MR267596",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b1e56fdd0bed.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "condition": "used",
-      "price": 56980.0,
       "price_currency": "CAD"
     },
     {
@@ -567,17 +490,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Jeep Grand Cherokee Altitude 3.6L | Sun/ Moonroof | Remote Engine Start | Power Driver Seat | Cruise Control",
-      "vin": "1C4RJFAG4MC686048",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/45041a0c5c8b.html",
-      "year": 2021,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 28980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Kia Forte Sedan EX | Keyless Ignition | Lane Keep Assist | Cruise Control | Keyless Entry",
       "vin": "3KPF54AD3ME344388",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/21755eb3bfd3.html",
@@ -596,7 +508,7 @@
       "make": "Kia",
       "model": "Sorento",
       "condition": "used",
-      "price": 25980.0,
+      "price": 24802.0,
       "price_currency": "CAD"
     },
     {
@@ -607,7 +519,29 @@
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 30980.0,
+      "price": 32080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Toyota RAV4 LE | Lane Keep Assist | Back-Up Camera | Adaptive Cruise Control | Apple Car Play/ Android Auto",
+      "vin": "2T3B1RFV5MC190071",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/74f5cb412d3e.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 29080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Toyota RAV4 XLE | Power Driver Seat | Sunroof | Back-Up Camera | Lane Keep Assist | Keyless Ignition",
+      "vin": "2T3R1RFV0MC207583",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b64215d93f32.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 32342.0,
       "price_currency": "CAD"
     },
     {
@@ -630,6 +564,17 @@
       "model": "Colorado",
       "condition": "used",
       "price": 38980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Chevrolet Colorado 4WD LT 2.8L Diesel | Rmt Start | Trailer Pkg | Power Windows",
+      "vin": "1GCPTCE18N1183528",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b9e23480d8eb.html",
+      "year": 2022,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "used",
+      "price": 38080.0,
       "price_currency": "CAD"
     },
     {
@@ -673,7 +618,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 35980.0,
+      "price": 32839.0,
       "price_currency": "CAD"
     },
     {
@@ -699,6 +644,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Chevrolet Tahoe Z71 5.3L | Panoramic Sun/ Moonroof | Power Driver Seat | 3rd Row Seat | Remote Engine Start",
+      "vin": "1GNSKPKD6NR300583",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/83fd9136d5c8.html",
+      "year": 2022,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "used",
+      "price": 64080.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Chevrolet Trailblazer RS | Power Driver Seat | Heated Steering Wheel | Back-Up Camera | Keyless Start",
       "vin": "KL79MUSL4NB095830",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/3fc6349ad09e.html",
@@ -707,6 +663,17 @@
       "model": "Trailblazer",
       "condition": "used",
       "price": 20980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Chevrolet Traverse LS 3.6L | 3rd Row Seat | Remote Engine Start | Back-Up Camera | Power Driver Seat | Cruise Control",
+      "vin": "1GNEVFKWXNJ158172",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/d8f64346cd16.html",
+      "year": 2022,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "used",
+      "price": 31080.0,
       "price_currency": "CAD"
     },
     {
@@ -721,17 +688,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford Bronco Sport Big Bend 4X4 1.5l | Htd Front Seats | Rmt Start | Roof Rails | 5 Passenger",
-      "vin": "3FMCR9B68NRD74271",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/786b36bbeca9.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 25980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Ford Edge Titanium | Adaptive Cruise Control | Heated Steering Wheel | Front & Rear Parking Sensors",
       "vin": "2FMPK4K96NBA95435",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/2c4ca122c7b1.html",
@@ -740,17 +696,6 @@
       "model": "Edge",
       "condition": "used",
       "price": 25980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 GMC Canyon 4WD Denali | Remote Engine Start | Heated/ Cooled Front Seat | Back-Up Camera | Cruise Control",
-      "vin": "1GTP6EE16N1119331",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/a76689c6885a.html",
-      "year": 2022,
-      "make": "GMC",
-      "model": "Canyon",
-      "condition": "used",
-      "price": 36900.0,
       "price_currency": "CAD"
     },
     {
@@ -776,28 +721,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 Rebel | Keyless Start | Leather Interior | Power Driver Seat | Back-Up Camera",
-      "vin": "1C6SRFLT7NN166881",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/0917517ccd97.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 45980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 2500 Power Wagon Off-Rd | Sunroof | Heated & Cooled Seats | Tow Hitch",
-      "vin": "3C6TR5EJ3NG294795",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/03933581a4da.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 49103.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 RAM 3500 Laramie Sport Level B 6.7L Cummins | Keyless Entry",
       "vin": "3C63R3EL0NG303443",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/449e12c720ac.html",
@@ -806,6 +729,17 @@
       "model": "3500",
       "condition": "used",
       "price": 62257.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Chevrolet Bolt EUV LT | Power Driver Seat | Heated/ Cooled Seats | Heated Steering Wheel | Remote Engine Start",
+      "vin": "1G1FY6S01P4122784",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/ff82b9d37b52.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Bolt EUV",
+      "condition": "used",
+      "price": 24648.0,
       "price_currency": "CAD"
     },
     {
@@ -908,6 +842,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Chevrolet Tahoe LT | Keyless Start | Lane Keep Assist | Sun/ Moonroof",
+      "vin": "1GNSKNKT3PR433543",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/90bcd59235d9.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "used",
+      "price": 71054.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Chrysler Pacifica Touring L | 7 Seats | Power Driver Seat | Power Liftgate | Back-Up Camera | Remote Start",
       "vin": "2C4RC1BG9PR567600",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/9b4432e0189d.html",
@@ -919,14 +864,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 XLT SUPERCREW 3.5L | REMOTE START | DYNAMIC HITCH ASSIST",
-      "vin": "1FTFW1E88PFD01135",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/8668a2c6a701.html",
+      "name": "2023 GMC Sierra 1500 AT4X 6.2L | Heads-Up Display | Massaging Seats | Sun/ Moonroof | Aerial View Display System",
+      "vin": "3GTUUFEL7PG342269",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/d6ee43e29311.html",
       "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "GMC",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 44020.0,
+      "price": 62080.0,
       "price_currency": "CAD"
     },
     {
@@ -941,25 +886,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 Big Horn/ Lone Start 5.7L | Keyless Start | Cruise Control | Active Noise Control System",
-      "vin": "1C6SRFMT9PN514584",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/aca4bab825f2.html",
+      "name": "2023 RAM 1500 Classic Crew Cab SLT 5.7L | Tow Hitch | Cruise Control | Power Door Locks",
+      "vin": "3C6RR7LT0PG666221",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/2f76a5a78f17.html",
       "year": 2023,
       "make": "RAM",
-      "model": "1500",
+      "model": "1500 Classic",
       "condition": "used",
-      "price": 41900.0,
+      "price": 34700.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Tundra Capstone Hybrid 3.5L | Sun/ Moonroof | Lane Keep Assist | Keyless Ignition | Adaptive Cruise Control",
-      "vin": "5TFVC5DB8PX020830",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/4536a175c5ff.html",
+      "name": "2023 Toyota Tundra Limited 3.5L | Leather Interior | Sunroof | Htd Str Wheel | Park Assist",
+      "vin": "5TFJA5DB2PX091929",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/7094a82aa10a.html",
       "year": 2023,
       "make": "Toyota",
       "model": "Tundra",
       "condition": "used",
-      "price": 65900.0,
+      "price": 61080.0,
       "price_currency": "CAD"
     },
     {
@@ -974,14 +919,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Colorado 4WD Z71 Trail Boss 2.7L | Sunroof | Rmt Start | Htd Front Seats",
-      "vin": "1GCPTDEK9R1138621",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/6de0a8f29a6d.html",
+      "name": "2024 Chevrolet Colorado 4WD LT | Power Driver Seat | Remote Engine Start | Heated Steering Wheel | Heated Front Seat",
+      "vin": "1GCPTCEK5R1311500",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b8d25c87988c.html",
       "year": 2024,
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 47980.0,
+      "price": 45080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Equinox RS | Sun/ Moonroof | Power Driver Seat | Aerial View Display System | Remote Engine Start",
+      "vin": "3GNAXWEG8RS236675",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/e6a6d98d0f4f.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "used",
+      "price": 33000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Malibu Sedan 1LT | Power Driver Seat | Back-Up Camera | Cruise Control | Sun/ Moonroof | Lane Keep Assist",
+      "vin": "1G1ZD5ST4RF140815",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/a4d61f4d35e1.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "condition": "used",
+      "price": 23080.0,
       "price_currency": "CAD"
     },
     {
@@ -1007,17 +974,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Silverado 1500 Custom Trail Boss | Lane Keep Assist | Back-Up Camera | Keyless Start | Front Collision Warning",
-      "vin": "3GCUDCED8RG179450",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/3c969713062d.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 47980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Chevrolet Silverado 1500 High Country 5.3L Z71 | Sun/ Moonroof | Heads-Up Display | Adaptive Cruise Control",
       "vin": "1GCUDJED9RZ249977",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/4fdf8d9c2277.html",
@@ -1026,6 +982,72 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 64900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 Custom Trail Boss 5.3L | Power Driver Seat | Lane Keep Assist | Back-Up Camera | Remote Engine Start",
+      "vin": "3GCUDCED8RG227934",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/1b13522e943c.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 43744.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 LT Trail Boss | Convenience Pkg II | Z71 Off-RD W/2in Lift",
+      "vin": "3GCUDFE83RG428791",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/862a5a232da0.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 56080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 LT Trail Boss | Power Driver Seat | Heated Steering Wheel | Premium Sound System | Sun/ Moonroof",
+      "vin": "3GCUDFE85RG415248",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/db164b14bf9a.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 56080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 LT Trail Boss 3.0L | Sun/ Moonroof | Power Driver Seat | Heated Steering Wheel | Remote Engine Start",
+      "vin": "3GCUDFE89RG430352",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/c23fafd13136.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 57080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 LT True North 5.3L| Remote Engine Start | Power Driver Seat | Heated Steering Wheel | Back-Up Camera",
+      "vin": "2GCUDDED3R1268602",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/caab303f3c71.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 44080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 RST 3.0L | Aerial View Display System | Remote Engine Start | Premium Sound System | Back-Up Camera",
+      "vin": "1GCUDEE82RZ240659",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/f5eb59ad34cf.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 55080.0,
       "price_currency": "CAD"
     },
     {
@@ -1040,14 +1062,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Silverado EV Work Truck | Rmt Start | Running Boards  | Power Door Locks",
-      "vin": "1GC10VEL0RU208289",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/de598a8639ba.html",
+      "name": "2024 Chevrolet Silverado 2500 LTZ Plus 6.6L |Sun/ Moonroof | Heated Steering Wheel | Heads-Up Display | Aerial View Display System",
+      "vin": "1GC4YPE70RF133800",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/83e0c28d3177.html",
       "year": 2024,
       "make": "Chevrolet",
-      "model": "Silverado EV",
+      "model": "Silverado 2500",
       "condition": "used",
-      "price": 75980.0,
+      "price": 67080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 3500 LT True North 6.6L Z71 Sport | Htd Seats | Rmt Start | Power Driver Seat | Aerial View Display Syst",
+      "vin": "2GC4YTE78R1211210",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/8c254c086b1d.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
+      "condition": "used",
+      "price": 63080.0,
       "price_currency": "CAD"
     },
     {
@@ -1059,6 +1092,17 @@
       "model": "Suburban",
       "condition": "used",
       "price": 74980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Suburban RST Luxury 3.0L Diesel | 3rd Row Seat | Aerial View Display System | Sun/ Moonroof | Heated Seats",
+      "vin": "1GNSKEKT1RR191483",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/239f4c8bf5a5.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "condition": "used",
+      "price": 69803.0,
       "price_currency": "CAD"
     },
     {
@@ -1114,17 +1158,6 @@
       "model": "Sierra 1500",
       "condition": "used",
       "price": 58980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 GMC Terrain SLE | Rmt Start | Rear Prkg AID | Htd Front Seats | Adap Cruise Control",
-      "vin": "3GKALTEG3RL342792",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/c8b1b4a0b3fe.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 28312.0,
       "price_currency": "CAD"
     },
     {
@@ -1194,6 +1227,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Toyota Tacoma Double Cab TRD Sport 2.4L | Power Driver Seat | Back-Up Camera | Keyless Ignition | Apple Car Play/Android Auto",
+      "vin": "3TYLE5JN9RT000180",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/ababc45c368d.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 54080.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Toyota Tundra Crewmax Limited 3.5L | Htd Str Wheel | Vntd Seats | Dual-Zn Climate Ctrl",
       "vin": "5TFJA5DB4RX177164",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/078c2a4a4a82.html",
@@ -1202,6 +1246,17 @@
       "model": "Tundra",
       "condition": "used",
       "price": 57980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Blazer RS | Htd STr Wheel & Seats | Rmt Start | Pano Sunroof | Blind Spot Monitor",
+      "vin": "3GNKBKRS6SS164861",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/3b92e75a4d87.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Blazer",
+      "condition": "used",
+      "price": 46080.0,
       "price_currency": "CAD"
     },
     {
@@ -1227,28 +1282,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Express 3500 Cargo Van 3500 WT 6.6L | Cruise Control | Keyless Entry | Remote Engine Start | Back-Up Camera",
-      "vin": "1GCZGGF74S1158239",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/56de4f03dd3f.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Express",
-      "condition": "used",
-      "price": 49173.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Silverado 1500 ZR2 6.2L | Aerial View Display System | Premium Sound System | Remote Engine Start | Sunroof",
-      "vin": "3GCUKHEL0SG267991",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/4a0244414373.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 67980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Chevrolet Silverado 1500 RST True North 2.7L | Heated Front Seat | Power Driver Seat | Remote Engine Start",
       "vin": "1GCPKEEK4SZ160140",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/465a4dcefaab.html",
@@ -1271,6 +1304,83 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Chevrolet Silverado 1500 LT True North 5.3L v8 | Power Driver Seat | Heated Steering Wheel | Remote Engine Start",
+      "vin": "1GCUKDED6SZ238853",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/d517b7278260.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 40559.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Silverado 1500 LT True North 5.3L | Remote Engine Start | Heated Steering Wheel | Heated Seats | Back-Up Camera",
+      "vin": "2GCUKDED7S1200279",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/ca5d5b620d87.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 42080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Silverado 1500 LT True North 5.3L V8 | Remote Engine Start | Power Driver Seat | Heated Steering Wheel",
+      "vin": "2GCUKDED2S1185321",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/91ce4bfd075d.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 39080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Silverado 1500 LT True North 5.3L | Power Driver Seat | Remote Engine Start | Heated Front Seat | Lane Keep Assist",
+      "vin": "2GCUKDED2S1209617",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/845d7ccfea73.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 43080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Silverado 1500 LT True North 5.3L | Power Driver Seat | Remote Engine Start | Heated Front Seats | Lane Keep Assist",
+      "vin": "2GCUKDED9S1147858",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/d65b72342c2b.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 43080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Silverado 3500 LT 6.6L Diesel | Heated Steering Wheel | Aerial View Display System | Remote Engine Start",
+      "vin": "1GC4KTEY4SF146798",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/8e793cdae43c.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
+      "condition": "used",
+      "price": 64080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Trailblazer LT | Power Driver Seat l Heated Steering Wheel | Back-Up Camera | Remote Engine Start",
+      "vin": "KL79MRSL4SB207812",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/ba6ede230e70.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "used",
+      "price": 27080.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Chevrolet Trax ACTIV | Power Driver Seat | Heated Front Seats | Back-Up Camera | Adaptive Cruise Control",
       "vin": "KL77LKE21SC071380",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b7617a52b0e7.html",
@@ -1290,6 +1400,17 @@
       "model": "Trax",
       "condition": "used",
       "price": 25980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Trax ACTIV FWD 1.2L | Htd Str Wheel & Seats | Rmt Start | Blind Spot Monitor",
+      "vin": "KL77LKE21SC105396",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/ff16e6d8e6bb.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 28080.0,
       "price_currency": "CAD"
     },
     {
@@ -1337,25 +1458,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 GMC Canyon Elevation 2.7L | Aerial View Display System | Adaptive Cruise Control | Power Driver Seat",
-      "vin": "1GTP2BEKXS1175786",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/099cd074897b.html",
+      "name": "2025 GMC Sierra 1500 SLE 5.3L | Running Boards | Remote Engine Start | Kodiak Package | Integrated Tailgate Step",
+      "vin": "3GTUUBED7SG261718",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/c3c1b0b517a1.html",
       "year": 2025,
       "make": "GMC",
-      "model": "Canyon",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 53980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 GMC HUMMER EV Pickup 2X | Sun/ Moonroof | Heated Steering Wheel | Aerial View Display System | Heated/ Cooled Seats",
-      "vin": "1GT40BDD1SU109265",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/b29773ea972e.html",
-      "year": 2025,
-      "make": "GMC",
-      "model": "Hummer EV",
-      "condition": "used",
-      "price": 94980.0,
+      "price": 50327.0,
       "price_currency": "CAD"
     },
     {
@@ -1403,6 +1513,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chevrolet Colorado 4WD Work Truck | Power Driver Seat | Keyless Start | Cruise Control | Back-Up Camera",
+      "vin": "1GCPTBEK8T1154840",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/0387ce7faac3.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "used",
+      "price": 50080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Colorado 4WD ZR2 | Sun/ Moonroof | Aerial View Display System | Cruise Control | Remote Engine Start",
+      "vin": "1GCPTFEK0T1163667",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/a133c87c1082.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "used",
+      "price": 61080.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Corvette 1LT | Dual-Zn Climate | Rwr Seats | Remov Roof",
       "vin": "1G1YA2D47T5104414",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/38da778c31d1.html",
@@ -1411,17 +1543,6 @@
       "model": "Corvette",
       "condition": "used",
       "price": 77192.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Corvette 1LT | Performance Exhaust |Targa Roof | Rmt Start | Lane Keep Assist",
-      "vin": "1G1YA2D44T5107576",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/2ffc347da2c9.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Corvette",
-      "condition": "used",
-      "price": 83827.0,
       "price_currency": "CAD"
     },
     {
@@ -1513,14 +1634,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trailblazer LT | Back-Up Camera | Cruise Control | Keyless Start | Keyless Entry | Apple Car Play/ Android Auto",
-      "vin": "KL79MRSLXTB122295",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/2ff5fb392d0f.html",
+      "name": "2026 Chevrolet Silverado 3500 LT | Dual Zn Climate | Pwr Seats | 360 HD Cam",
+      "vin": "1GC3KTEY4TF127925",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/dcdaccedca78.html",
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Trailblazer",
+      "model": "Silverado 3500",
       "condition": "used",
-      "price": 27980.0,
+      "price": 65995.0,
       "price_currency": "CAD"
     },
     {
@@ -1535,6 +1656,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chevrolet Trailblazer LT AWD 1.3L | Htd Str Wheel & Seats | Rmt Start | Lane Keep Assist",
+      "vin": "KL79MRSL2TB122100",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/410ca3921353.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "used",
+      "price": 29080.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Traverse LT | Lane Keep Assist | Power Driver Seat | Adaptive Cruise Control | Keyless Entry",
       "vin": "1GNEVGKS5TJ186672",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/f644db7c9ba5.html",
@@ -1543,6 +1675,28 @@
       "model": "Traverse",
       "condition": "used",
       "price": 45980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Traverse LT AWD 2.5L | Htd Str Wheel & Seats | Rmt Start | Lane kepp Assist",
+      "vin": "1GNEVGKS6TJ186745",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/70ea72682d95.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "used",
+      "price": 49080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Traverse LT | Power Driver Seat | Remote Engine Start | Lane Keep Assist | Heated Steering Wheel",
+      "vin": "1GNEVGKS2TJ185821",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/0168fdcbf53a.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "used",
+      "price": 47380.0,
       "price_currency": "CAD"
     },
     {
