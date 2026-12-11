@@ -4,7 +4,7 @@
 
 ## Inventory
 - [Used vehicles](https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/used/): 158 vehicles, updated regularly
-- [New vehicles](https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/): 423 vehicles, updated regularly
+- [New vehicles](https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/new/): 426 vehicles, updated regularly
 - [Inventory feed](https://willyml1979-dotcom.github.io/kelowna-chevrolet-mirror/inventory.json): structured JSON, index of all vehicles with VIN, year, make, model and price; full details are on each vehicle page
 
 ## Resources
